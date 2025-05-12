@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "name": "@favo/eslint-config",
+  "main": "index.js",
+  "license": "MIT",
+  "devDependencies": {
+    "@rocketseat/eslint-config": "^2.2.2",
+    "eslint": "^8.57.1"
+  }
+}
